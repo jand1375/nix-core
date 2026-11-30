@@ -10,6 +10,7 @@
   services.flatpak.packages = [
     "com.spotify.Client"
     "com.vivaldi.Vivaldi"
+    "org.remmina.Remmina"
   ];
   # DELETES ANY IMPERATIVE FLATPAKS ON REBUILD
   services.flatpak.uninstallUnmanaged = true;

@@ -44,8 +44,6 @@
     pulsemixer
     ipmitool
     qmapshack
-    remmina
-    freerdp
   ];
 
   programs.wireshark = {
