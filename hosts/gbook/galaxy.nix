@@ -44,7 +44,15 @@
     pulsemixer
     ipmitool
     qmapshack
+    libcamera # `cam -l` to check the webcam is detected
+    v4l-utils
   ];
+
+  # WEBCAM (Intel IPU6 MIPI camera, mainline kernel + libcamera via PipeWire)
+  # Uses linuxPackages_latest's in-tree IPU6 driver and the firmware from
+  # enableRedistributableFirmware. Apps like Snapshot read it through PipeWire.
+  # Nothing else to enable here: PipeWire/WirePlumber are already on and
+  # nyx is already in the "video" group (packages/common.nix).
 
   programs.wireshark = {
     enable = true;

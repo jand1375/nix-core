@@ -199,6 +199,32 @@ in
           ];
         }
 
+        # Screenshots: area to clipboard + ~/Pictures, full screen, active window
+        {
+          _args = [
+            "Print"
+            (lua ''hl.dsp.exec_cmd("grimblast --notify copysave area")'')
+          ];
+        }
+        {
+          _args = [
+            "SUPER + SHIFT + S"
+            (lua ''hl.dsp.exec_cmd("grimblast --notify copysave area")'')
+          ];
+        }
+        {
+          _args = [
+            "SHIFT + Print"
+            (lua ''hl.dsp.exec_cmd("grimblast --notify copysave screen")'')
+          ];
+        }
+        {
+          _args = [
+            "CTRL + Print"
+            (lua ''hl.dsp.exec_cmd("grimblast --notify copysave active")'')
+          ];
+        }
+
         {
           _args = [
             "SUPER + mouse:272"
@@ -247,6 +273,19 @@ in
       };
     };
   };
+
+  # SCREENSHOTS + CAMERA
+  home.packages = with pkgs; [
+    grimblast # screenshot helper (uses grim + slurp)
+    grim
+    slurp
+    wl-clipboard
+    libnotify
+    snapshot # simple camera app: take photos from the webcam
+  ];
+
+  # Notification daemon so grimblast --notify shows a popup
+  services.mako.enable = true;
 
   # ROFI CONFIGURATION BLOCK
   programs.rofi = {
