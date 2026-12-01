@@ -11,7 +11,7 @@
     "com.spotify.Client"
     "com.vivaldi.Vivaldi"
     "org.remmina.Remmina"
-    "org.gnome.Snapshot"
+    "org.keepassxc.KeePassXC"
   ];
   # DELETES ANY IMPERATIVE FLATPAKS ON REBUILD
   services.flatpak.uninstallUnmanaged = true;
