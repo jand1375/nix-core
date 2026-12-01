@@ -281,7 +281,7 @@ in
     slurp
     wl-clipboard
     libnotify
-    snapshot # simple camera app: take photos from the webcam
+    guvcview # webcam app: camera button saves photos to ~/pictures
   ];
 
   # Notification daemon so grimblast --notify shows a popup
