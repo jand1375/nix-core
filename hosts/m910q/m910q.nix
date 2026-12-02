@@ -16,12 +16,14 @@
     ../../modules/flatpak
   ];
   home-manager.users.nyx = {
-    home.stateVersion = "26.05";
+    home.stateVersion = "26.11";
     imports = [
       ../../modules/neovim/home.nix
       ../../modules/hyprland/home.nix
+      ../../modules/yazi/home.nix
       ../../modules/kitty/home.nix
       ../../modules/bash/home.nix
+      ../../modules/rclone/home.nix
     ];
   };
 
@@ -44,6 +46,8 @@
   environment.systemPackages = with pkgs; [
     wireplumber
     pulsemixer
+    ipmitool
+
   ];
 
   services.openssh = {
@@ -63,5 +67,11 @@
     alsa.support32Bit = true;
     pulse.enable = true;
   };
-  system.stateVersion = "26.05";
+
+  progrmas.wireshark = {
+    enable = true;
+    package = pkgs.wireshark;
+  };
+
+  system.stateVersion = "26.11";
 }

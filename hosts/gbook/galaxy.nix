@@ -12,7 +12,6 @@
     ../../packages/common.nix
     ../../packages/cyber.nix
     ../../modules/hyprland
-    #    ../../modules/xfce
     ../../modules/podman
     ../../services/qemu
     ../../instances/xclarity
@@ -21,7 +20,7 @@
     ../../modules/ansible
   ];
   home-manager.users.nyx = {
-    home.stateVersion = "26.05";
+    home.stateVersion = "26.11";
     imports = [
       ../../modules/hyprland/home.nix
       ../../modules/neovim/home.nix
@@ -40,11 +39,8 @@
     wireplumber
     rot8
     prismlauncher
-    #    qutebrowser
-    cage
     pulsemixer
     ipmitool
-    qmapshack
     libcamera # `cam -l` to check the webcam is detected
     v4l-utils
   ];
@@ -106,5 +102,5 @@
   # Enable touchpad support (enabled default in most desktopManager).
   services.libinput.enable = true;
   services.openssh.enable = true;
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }

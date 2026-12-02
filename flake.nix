@@ -5,7 +5,7 @@
   # External Dependicies Inputs
   # Standard NixOs Packages
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     nixvirt.url = "github:AshleyYakeley/NixVirt";
     nix-flatpak.url = "github:gmodena/nix-flatpak";
     disko = {
@@ -15,7 +15,7 @@
 
     # User-level Configuration Tool, Keep HomeManager on same version as system
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
