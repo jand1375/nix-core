@@ -15,4 +15,8 @@
   ];
   # DELETES ANY IMPERATIVE FLATPAKS ON REBUILD
   services.flatpak.uninstallUnmanaged = true;
+  services.flatpak.overrides = {
+    "com.vivaldi.Vivaldi".Context.filesystems = [ "~/OneDrive" ];
+  };
+
 }

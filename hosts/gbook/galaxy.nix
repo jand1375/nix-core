@@ -29,6 +29,7 @@
       ../../modules/neomutt/home.nix
       ../../modules/kitty/home.nix
       ../../modules/bash/home.nix
+      ../../modules/rclone/home.nix
     ];
   };
 
