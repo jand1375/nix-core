@@ -29,7 +29,7 @@
     ticker
     openssl
     awscli2
-
+    claude-code
   ];
   nixpkgs.config.allowUnfree = true;
 
