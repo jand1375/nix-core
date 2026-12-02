@@ -2,7 +2,7 @@
 {
   imports = [
     ./hardware-configuration.nix
-    ../../common/common.nix
+    ../../packages/common.nix
     ../../services/prometheus
   ];
   home-manager.users.nyx = {

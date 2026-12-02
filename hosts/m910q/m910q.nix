@@ -68,7 +68,7 @@
     pulse.enable = true;
   };
 
-  progrmas.wireshark = {
+  programs.wireshark = {
     enable = true;
     package = pkgs.wireshark;
   };

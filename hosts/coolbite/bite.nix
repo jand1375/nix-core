@@ -2,7 +2,7 @@
 {
   imports = [
   ./hardware-configuration.nix
-  ../../common/common.nix
+  ../../packages/common.nix
   ];
 
 boot.loader.systemd-boot.enable = true;
